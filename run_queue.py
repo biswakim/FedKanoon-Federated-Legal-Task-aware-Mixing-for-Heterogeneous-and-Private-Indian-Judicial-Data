@@ -4,7 +4,7 @@ Runs a queue of fl_judicial.py experiments on ONE GPU inside a time budget.
   * an FL run interrupted by the Kaggle 12 h limit resumes from its last round (ckpt.pt);
   * hyper-parameters are chosen on VALIDATION loss only (column sel_val_loss), never on test.
 
-Plans
+
   sweep   (session 1)  one encoder per GPU:
           stage 1: FedAvg with lr 2e-4 vs 5e-4, then head vs head+tail truncation (on the better lr)
           stage 2: with the chosen lr/truncation: local, central, FedProx, FedAvgM, loss-weighting
