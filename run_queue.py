@@ -1,5 +1,5 @@
 """
-Runs a queue of fl_judicial.py experiments on ONE GPU inside a time budget.
+Runs queue of fl_judicial.py experiments on ONE GPU inside a time budget.
   * finished runs are skipped (per_court_test.csv exists), so a queue can be restarted any time;
   * an FL run interrupted by the Kaggle 12 h limit resumes from its last round (ckpt.pt);
   * hyper-parameters are chosen on VALIDATION loss only (column sel_val_loss), never on test.
